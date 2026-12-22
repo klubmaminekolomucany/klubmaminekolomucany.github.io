@@ -1,0 +1,5 @@
+---
+const {a}=Astro.props;
+const base=import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<article class="archive">{a.image && <img src={base+a.image} alt={a.title} loading="lazy"/>}<p class="muted">{a.dateLabel || new Date(a.date+'T12:00:00').toLocaleDateString('cs-CZ')}</p><h3>{a.title}</h3><p>{a.text}</p><a href={base+'archiv/'+a.slug+'/'}>Více o akci →</a></article>

@@ -1,0 +1,8 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import data from '../../data/archive.json';
+export function getStaticPaths(){return data.map(a=>({params:{slug:a.slug},props:{a}}));}
+const {a}=Astro.props;
+const base=import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<Layout title={a.title+' | Klub maminek'}><main class="wrap"><section><a href={base+'archiv/'}>← Všechny akce</a><h1 style="margin-top:24px">{a.title}</h1><p class="muted">{a.dateLabel || new Date(a.date+'T12:00:00').toLocaleDateString('cs-CZ')}</p><p>{a.text}</p>{a.link && <p><a href={a.link}>Web akce ↗</a></p>}<div class="detail-gallery">{(a.photos || []).map(photo=><a href={base+photo}><img src={base+photo} alt={a.title} loading="lazy"/></a>)}</div></section></main></Layout>

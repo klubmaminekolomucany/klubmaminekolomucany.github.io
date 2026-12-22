@@ -1,0 +1,8 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ArchiveCard from '../../components/ArchiveCard.astro';
+import data from '../../data/archive.json';
+const items=data.sort((a,b)=>b.date.localeCompare(a.date));
+const years=[...new Set(items.map(a=>a.date.slice(0,4)))];
+---
+<Layout title="Archiv akcí | Klub maminek"><main class="wrap"><section><h1>Co jsme společně zažili</h1>{years.map(y=><section><h2>{y}</h2><div class="grid">{items.filter(a=>a.date.startsWith(y)).map(a=><ArchiveCard a={a}/>)}</div></section>)}</section></main></Layout>

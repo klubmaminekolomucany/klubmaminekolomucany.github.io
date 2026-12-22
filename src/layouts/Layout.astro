@@ -1,0 +1,109 @@
+---
+import "../styles/global.css";
+const { title = "Klub maminek Olomučany" } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+---
+
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="wrap head">
+        <a aria-label="Úvodní stránka" class="logo" href={base + "#top"}>
+          <img alt="Klub maminek Olomučany" src={base + "images/logo.png"} />
+        </a>
+        <button aria-controls="nav" aria-expanded="false" class="menu">
+          ☰ Menu
+        </button>
+        <nav id="nav">
+          <a href={base + "#akce"}>Akce</a>
+          <a href={base + "#setkani"}>Pravidelná setkání</a>
+          <a href={base + "#onas"}>O nás</a>
+          <a href={base + "#kontakt"}>Kontakt</a>
+        </nav>
+      </div>
+    </header>
+    <slot />
+    <footer id="kontakt">
+      <div class="wrap">
+        <h2>Kontakt</h2>
+        <strong>Klub maminek Olomučany, z. s.</strong>
+        <div class="socials">
+          <a
+            aria-label="Facebook"
+            href="https://www.facebook.com/klubmaminekolomucany"
+            title="Facebook"
+          >
+            <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M14 21v-8h3l.5-3H14V8c0-1 .4-2 2-2h2V3h-3c-3 0-5 2-5 5v2H7v3h3v8z"></path>
+            </svg>
+          </a>
+          <a
+            aria-label="Instagram"
+            href="https://www.instagram.com/klubmaminekolomucany"
+            title="Instagram"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <rect height="18" rx="5" width="18" x="3" y="3"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" fill="currentColor" r=".8"></circle>
+            </svg>
+          </a>
+          <a
+            aria-label="E-mail"
+            href="mailto:klubmaminekolomucany@gmail.com"
+            title="E-mail"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <rect height="14" rx="2" width="18" x="3" y="5"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg>
+          </a>
+        </div>
+        <p>
+          <a
+            href="https://www.olomucany.cz/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Oficiální web obce Olomučany ↗
+          </a>
+        </p>
+      </div>
+    </footer>
+    <script is:inline>
+      const menu = document.querySelector(".menu"),
+        nav = document.querySelector("nav");
+      menu.addEventListener("click", () => {
+        menu.setAttribute("aria-expanded", nav.classList.toggle("open"));
+      });
+      nav.querySelectorAll("a").forEach((a) =>
+        a.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menu.setAttribute("aria-expanded", "false");
+        }),
+      );
+    </script>
+  </body>
+</html>
