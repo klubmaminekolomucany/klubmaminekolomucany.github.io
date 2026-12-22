@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({output:'static',base:process.env.SITE_BASE || '/' });
+export default defineConfig({output:'static',site: 'https://klubmaminekolomucany.github.io', base: '/', });
