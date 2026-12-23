@@ -44,3 +44,15 @@ body:has(#top) header{margin:16px auto 0;max-width:1120px;border-radius:6px;top:
 #onas{padding:28px 32px}.about-grid{display:grid;grid-template-columns:1fr;gap:24px}.about-grid img{width:100%;height:auto}.about-invite{border-top:1px solid #eee;padding-top:16px;text-align:center}
 body:has(#top) footer{background:transparent;color:#402623}
 @media(max-width:700px){.dashboard{grid-template-columns:1fr;gap:28px}body:has(#top) header{margin:10px 16px 0}.dashboard #akce{padding:20px 14px}.dashboard .news-item{max-width:360px}.about-grid{grid-template-columns:1fr}#onas{padding:24px 20px}}
+
+/* About and recurring meetings form a shared community section. */
+.community{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:start;padding-top:0;padding-bottom:24px}
+.dashboard + .community{background:transparent;border:0;border-radius:0;margin-bottom:0;width:100%}
+.community #onas{width:100%;margin:0;padding:28px 24px}
+.community .regular{background:transparent;text-align:center;padding:24px 0;color:#402623}
+.community .regular .wrap{padding:0}
+.community .regular .two{grid-template-columns:1fr}
+.community .regular .activity{background:transparent!important;padding:0}
+.community .regular h2{font-size:36px}
+.community + section.wrap{background:white;border-radius:6px;width:calc(100% - 32px);margin-bottom:24px}
+@media(max-width:700px){.community{grid-template-columns:1fr;gap:12px}.community #onas{padding:24px 20px}.community .regular{padding:16px 0}}
