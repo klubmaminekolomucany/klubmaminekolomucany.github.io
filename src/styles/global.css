@@ -93,3 +93,6 @@ h1,h2,.paper-note h3,.poster b{font-family:Montserrat,sans-serif;font-weight:800
 .meeting-days{flex-wrap:wrap}
 @media(max-width:850px){.dashboard{grid-template-columns:1fr}.community{grid-template-columns:1fr}}
 @media(max-width:520px){.dashboard .upcoming{grid-template-columns:1fr}.dashboard .paper-note{flex-direction:row;min-height:0;text-align:left;padding:20px 14px}.event-illustration{width:75px;height:75px}.community .about-grid{grid-template-columns:1fr}}
+
+/* Match the noticeboard height to the news column on desktop. */
+@media(min-width:851px){.dashboard{align-items:stretch}.dashboard-right{display:flex;min-width:0}.dashboard #akce{width:100%;display:flex;flex-direction:column}.dashboard .upcoming{flex:1;align-content:center;align-items:center}.dashboard .paper-note{min-height:270px;justify-content:center}.event-illustration{height:115px;max-width:135px}}
