@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
 
 :root{--red:#D98077;--yellow:#ECD68A;--green:#B9C88A;--text:#333333}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:#fff;color:var(--text);font:400 15px/1.7 Montserrat,Arial,sans-serif}a{color:inherit}header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:5}.wrap{max-width:1120px;margin:auto;padding:0 28px}.head{display:flex;align-items:center;justify-content:space-between;min-height:96px;gap:24px}.logo{width:190px;display:block}.logo img{width:100%;display:block}nav{display:flex;gap:28px}nav a{text-decoration:none;font-size:13px;font-weight:600}nav a:hover{color:#a64e46}.menu{display:none;background:white;border:1px solid #ddd;border-radius:6px;padding:8px 12px;font:inherit}section{padding:42px 0}h1,h2{font:600 44px/1.1 Caveat,'Segoe Print',cursive;margin:0 0 24px}h3{font-size:17px;margin:0 0 8px}p{margin:0 0 12px}.pf{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:64px;align-items:center}.pf img{width:100%;display:block}.intro h1{font-size:48px;color:#a64e46}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:#777}.line{width:64px;height:5px;border-radius:5px;background:var(--yellow);margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.event{border:1px solid #e8e8e8;border-radius:12px;overflow:hidden}.poster{aspect-ratio:210/297;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;gap:12px}.poster b{font:700 34px/1.1 Caveat,cursive}.poster small{font-size:11px}.eventbody{padding:18px}.muted{color:#666;font-size:13px}.btn{display:inline-block;background:var(--red);color:#262626;text-decoration:none;padding:10px 17px;border-radius:7px;font:600 13px Montserrat,Arial,sans-serif;border:0;cursor:pointer}.regular{background:#f7f8f4}.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.activity{padding:25px;border-radius:12px}.activity h3{font-size:20px}.archive{padding:22px;border:1px solid #e8e8e8;border-radius:10px}footer{background:#f5f6f4;padding:36px 0;font-size:13px}footer a{overflow-wrap:anywhere}.note{font-size:12px;color:#666}dialog{border:0;border-radius:12px;padding:28px;max-width:90%;width:460px}dialog::backdrop{background:#0007}button:focus-visible,a:focus-visible{outline:3px solid #333;outline-offset:3px}@media(max-width:700px){.wrap{padding:0 20px}.head{min-height:76px}.logo{width:150px}.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:20px;box-shadow:0 6px 12px #0001;flex-direction:column;gap:16px}nav.open{display:flex}.pf{grid-template-columns:1fr;gap:22px}.pf img{max-width:440px;margin:auto}.intro h1{font-size:38px}.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.poster{max-height:420px}section{padding:30px 0}h2{font-size:37px}}
 .socials{display:flex;gap:12px;margin:18px 0}.socials a,.socials span{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;border-radius:50%;background:var(--red);color:#333}.socials a:hover{background:var(--yellow)}.socials span{opacity:.55}.socials svg{width:23px;height:23px}.place{margin-top:14px;font-size:13px}.archive .pending{font-size:13px;color:#666}
@@ -68,5 +68,28 @@ body:has(#top) footer{background:transparent;color:#402623}
 .dashboard .paper-note{display:flex;flex-direction:row;align-items:center;gap:16px}.event-illustration{width:90px;height:90px;object-fit:contain;mix-blend-mode:multiply;flex-shrink:0}.paper-copy{min-width:0;flex:1}.about-illustration{display:block;max-width:440px;margin:auto;object-fit:contain}@media(max-width:400px){.event-illustration{width:64px;height:64px}.dashboard .paper-note{gap:10px}}
 
 /* Display typography */
-h1,h2,.paper-note h3,.poster b{font-family:'DynaPuff',Montserrat,sans-serif;font-weight:700}
+h1,h2,.paper-note h3,.poster b{font-family:Montserrat,sans-serif;font-weight:800}
 .welcome .intro h1{font-size:clamp(30px,4vw,48px);line-height:1.15}
+
+/* Wider noticeboard and compact community layout */
+.welcome .intro h1{font-size:clamp(25px,3.2vw,38px)}
+.dashboard{grid-template-columns:minmax(0,35fr) minmax(0,65fr)}
+.dashboard .news h2{color:white}
+.dashboard h2,.community h2,.community .regular h2{font-size:clamp(23px,2.4vw,30px);line-height:1.2}
+.dashboard #akce{border:6px solid #c5c6c5;border-image:linear-gradient(135deg,#eee,#aaa 45%,#e9e9e9 70%,#aaa) 1;background:linear-gradient(120deg,#fff,#f4f4f2);box-shadow:inset 0 0 4px #7775,0 5px 12px #64342c45;padding:24px 18px 30px}
+.dashboard .upcoming{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start;padding-top:12px}
+.dashboard .paper-note{flex-direction:column;align-items:center;text-align:center;gap:8px;min-height:235px;padding:22px 10px 16px;box-shadow:2px 5px 7px #0003,inset 0 0 18px #9b815511;transform:rotate(-3deg);border-radius:0 1px 9px 1px}
+.dashboard .paper-note:nth-child(2){transform:rotate(2deg);background:repeating-linear-gradient(#fff 0px,#fff 23px,#dce4ec 24px,#fff 25px)}
+.dashboard .paper-note:nth-child(3){transform:rotate(-1.5deg)}
+.paper-note:before{left:calc(50% - 9px);background:radial-gradient(circle at 30% 25%,#ffffff90,transparent 55%),var(--pin);box-shadow:1px 3px 4px #0005,inset -2px -3px 4px #0003}
+.paper-note:after{content:'';position:absolute;bottom:0;right:0;width:13px;height:13px;background:linear-gradient(135deg,transparent 48%,#0001 50%,#fff9 70%);pointer-events:none}
+.paper-note h3{font-size:clamp(15px,1.6vw,21px);line-height:1.2;overflow-wrap:anywhere}
+.event-illustration{width:100%;height:90px;max-width:110px}
+.paper-copy{width:100%}.paper-copy .place{font-size:12px}
+.community{grid-template-columns:minmax(0,65fr) minmax(0,35fr);gap:24px}
+.community #onas,.community .regular{padding-top:24px}
+.community .about-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:16px}
+.community .regular h2{font-size:clamp(23px,2.4vw,30px)}
+.meeting-days{flex-wrap:wrap}
+@media(max-width:850px){.dashboard{grid-template-columns:1fr}.community{grid-template-columns:1fr}}
+@media(max-width:520px){.dashboard .upcoming{grid-template-columns:1fr}.dashboard .paper-note{flex-direction:row;min-height:0;text-align:left;padding:20px 14px}.event-illustration{width:75px;height:75px}.community .about-grid{grid-template-columns:1fr}}
