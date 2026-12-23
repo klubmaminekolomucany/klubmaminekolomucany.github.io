@@ -146,3 +146,5 @@ body:has(#top) header::before{border-radius:999px;transform:none;box-shadow:0 3p
 
 body:has(#top) header nav a{font-family:Kalam,Montserrat,sans-serif;font-size:20px;font-weight:700}
 @media(max-width:700px){body:has(#top) header nav{border-radius:20px;top:calc(100% + 8px)}}
+
+body:has(#top) footer{text-align:center}body:has(#top) footer .socials{justify-content:center}
