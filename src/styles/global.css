@@ -110,3 +110,5 @@ body:has(#top) .head{min-height:116px;padding-block:12px}
 .dashboard .paper-note:nth-child(3)::before{left:46%}
 @media(min-width:851px){.dashboard .upcoming{gap:20px;padding:12px 10px 24px;align-items:center}.dashboard .paper-note{min-height:0;justify-content:flex-start;transform:translateY(-13px) rotate(-5deg)}.dashboard .paper-note:nth-child(2){transform:translateY(17px) rotate(3deg)}.dashboard .paper-note:nth-child(3){transform:translateY(-3px) rotate(-3deg)}.event-illustration{height:95px;max-width:110px}}
 @media(max-width:700px){body:has(#top) .head{min-height:94px;padding-block:10px}}
+
+.community-band > section.wrap > h2{color:var(--red)}
