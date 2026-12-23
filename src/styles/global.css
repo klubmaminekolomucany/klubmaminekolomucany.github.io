@@ -153,3 +153,9 @@ body:has(#top) footer,body:has(#top) footer h2,body:has(#top) footer a,body:has(
 body:has(#top) footer .socials a:hover{background:#ffffff26}
 
 body:has(#top) footer .socials a{background:white;color:var(--red);border-radius:48% 52% 43% 57% / 56% 43% 57% 44%}body:has(#top) footer .socials a:nth-child(2){border-radius:55% 45% 51% 49% / 60% 52% 48% 40%}body:has(#top) footer .socials a:nth-child(3){border-radius:45% 55% 58% 42% / 52% 48% 52% 48%}body:has(#top) footer .socials a:hover{background:#fff0df;color:#a64e46}
+
+/* Prevent flex shrink and explicitly paint event metadata. */
+.dashboard .paper-note .paper-copy{flex:0 0 auto;min-height:max-content;overflow:visible;transform:translateZ(0)}
+.dashboard .paper-note .paper-copy p,.dashboard .paper-note .paper-copy time{display:block;color:#333!important;visibility:visible!important;opacity:1!important;position:relative;z-index:3;mix-blend-mode:normal}
+.dashboard .paper-note{overflow:visible;filter:none}
+@media(max-width:520px){.dashboard .paper-note .paper-copy{flex:1 1 auto;width:auto}}
