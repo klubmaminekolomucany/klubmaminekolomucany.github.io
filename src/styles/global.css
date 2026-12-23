@@ -96,3 +96,17 @@ h1,h2,.paper-note h3,.poster b{font-family:Montserrat,sans-serif;font-weight:800
 
 /* Match the noticeboard height to the news column on desktop. */
 @media(min-width:851px){.dashboard{align-items:stretch}.dashboard-right{display:flex;min-width:0}.dashboard #akce{width:100%;display:flex;flex-direction:column}.dashboard .upcoming{flex:1;align-content:center;align-items:center}.dashboard .paper-note{min-height:270px;justify-content:center}.event-illustration{height:115px;max-width:135px}}
+
+/* Organic header and individually shaped paper scraps */
+body:has(#top) header{border-radius:18px 11px 22px 13px / 12px 19px 13px 20px}
+body:has(#top) .head{min-height:116px;padding-block:12px}
+.dashboard .paper-note{isolation:isolate;background:none!important;box-shadow:none;border-radius:0;min-height:0;padding:24px 12px 20px}
+.dashboard .paper-note::after{z-index:-1;inset:0;width:auto;height:auto;background:linear-gradient(112deg,transparent 28%,#7563400b 30%,#fff8 31%,transparent 34%),linear-gradient(165deg,transparent 57%,#79674412 59%,#fff9 60%,transparent 64%),#fff6dc;clip-path:polygon(0 1%,23% 0,48% 1%,77% 0,100% 2%,98% 30%,100% 59%,98% 83%,100% 95%,91% 98%,74% 97%,55% 100%,32% 98%,14% 100%,1% 97%,2% 72%,0 48%,1% 25%);filter:none}
+.dashboard .paper-note{filter:drop-shadow(2px 4px 3px #0003)}
+.dashboard .paper-note:nth-child(2)::after{background:linear-gradient(125deg,transparent 45%,#9992 46%,#fff9 48%,transparent 51%),repeating-linear-gradient(#fff 0 23px,#dce4ec 24px,#fff 25px);clip-path:polygon(0 2%,8% 0,12% 4%,18% 0,24% 4%,30% 0,36% 4%,42% 0,48% 4%,54% 0,60% 4%,66% 0,72% 4%,78% 0,84% 4%,90% 0,96% 4%,100% 1%,99% 98%,83% 100%,61% 98%,42% 100%,20% 97%,0 99%)}
+.dashboard .paper-note:nth-child(3)::after{background:linear-gradient(145deg,transparent 62%,#7b845322 64%,#fff7 65%,transparent 69%),#eff3df;clip-path:polygon(1% 0,24% 2%,51% 0,79% 2%,100% 0,98% 26%,100% 52%,97% 78%,99% 94%,86% 100%,63% 98%,42% 100%,18% 97%,0 99%,2% 70%,0 44%)}
+.dashboard .paper-note::before{z-index:2;left:36%}
+.dashboard .paper-note:nth-child(2)::before{left:60%}
+.dashboard .paper-note:nth-child(3)::before{left:46%}
+@media(min-width:851px){.dashboard .upcoming{gap:20px;padding:12px 10px 24px;align-items:center}.dashboard .paper-note{min-height:0;justify-content:flex-start;transform:translateY(-13px) rotate(-5deg)}.dashboard .paper-note:nth-child(2){transform:translateY(17px) rotate(3deg)}.dashboard .paper-note:nth-child(3){transform:translateY(-3px) rotate(-3deg)}.event-illustration{height:95px;max-width:110px}}
+@media(max-width:700px){body:has(#top) .head{min-height:94px;padding-block:10px}}
