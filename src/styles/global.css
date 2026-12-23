@@ -120,3 +120,9 @@ body:has(#top) .head{min-height:116px;padding-block:12px}
 .dashboard .paper-note:nth-child(3){--paper-image:url('/images/paper-green.png')}
 .dashboard .paper-note::before{top:9px}
 @media(min-width:851px){.dashboard .paper-note{min-height:245px}.dashboard .upcoming{gap:12px;padding-inline:0}}
+
+/* Organic pebble-like header silhouette, with navigation kept unclipped. */
+body:has(#top) header{background:transparent;border:0;border-radius:0;isolation:isolate}
+body:has(#top) header::before{content:'';position:absolute;inset:0;z-index:-1;background:white;border-radius:5% 7% 4% 6% / 42% 34% 39% 31%;pointer-events:none}
+body:has(#top) .head{padding-inline:clamp(24px,4vw,48px)}
+@media(max-width:700px){body:has(#top) header::before{border-radius:8% 12% 9% 7% / 29% 35% 31% 25%}body:has(#top) .head{padding-inline:20px}}
