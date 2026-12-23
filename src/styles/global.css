@@ -148,3 +148,6 @@ body:has(#top) header nav a{font-family:Kalam,Montserrat,sans-serif;font-size:20
 @media(max-width:700px){body:has(#top) header nav{border-radius:20px;top:calc(100% + 8px)}}
 
 body:has(#top) footer{text-align:center}body:has(#top) footer .socials{justify-content:center}
+
+body:has(#top) footer,body:has(#top) footer h2,body:has(#top) footer a,body:has(#top) footer .socials a{color:white}
+body:has(#top) footer .socials a:hover{background:#ffffff26}
