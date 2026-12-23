@@ -112,3 +112,11 @@ body:has(#top) .head{min-height:116px;padding-block:12px}
 @media(max-width:700px){body:has(#top) .head{min-height:94px;padding-block:10px}}
 
 .community-band > section.wrap > h2{color:var(--red)}
+
+/* Photographic paper textures; event content remains editable HTML. */
+.dashboard .paper-note::after,.dashboard .paper-note:nth-child(2)::after,.dashboard .paper-note:nth-child(3)::after{clip-path:none;background:var(--paper-image) center / 100% 100% no-repeat;inset:0}
+.dashboard .paper-note{--paper-image:url('/images/paper-yellow.png');padding:30px 19px 28px;filter:drop-shadow(2px 4px 3px #0002)}
+.dashboard .paper-note:nth-child(2){--paper-image:url('/images/paper-lined.png');padding-left:28px;padding-right:15px}
+.dashboard .paper-note:nth-child(3){--paper-image:url('/images/paper-green.png')}
+.dashboard .paper-note::before{top:9px}
+@media(min-width:851px){.dashboard .paper-note{min-height:245px}.dashboard .upcoming{gap:12px;padding-inline:0}}
