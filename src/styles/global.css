@@ -139,3 +139,7 @@ h1,h2,.paper-note h3,.poster b{font-family:Nunito,Montserrat,sans-serif;font-wei
 body:has(#top) header{margin-top:16px;top:8px}
 body:has(#top) header::before{border-radius:8% 12% 9% 5% / 65% 48% 52% 35%;transform:rotate(-.25deg)}
 h1,h2,.paper-note h3,.poster b{font-family:Kalam,Montserrat,sans-serif;font-weight:700}
+
+body:has(#top) header{width:calc(100% - 32px);margin:16px auto 0}
+body:has(#top) header::before{border-radius:999px;transform:none;box-shadow:0 3px 8px #64342c25}
+@media(max-width:700px){body:has(#top) .menu{font-size:0;border:0;background:transparent;box-shadow:none;width:44px;height:44px;padding:10px;cursor:pointer}body:has(#top) .menu::before{content:'';display:block;width:24px;height:2px;background:#333;border-radius:2px;box-shadow:0 -7px #333,0 7px #333}body:has(#top) .head{padding-inline:22px}.community-band .community #onas{padding-inline:0}}
