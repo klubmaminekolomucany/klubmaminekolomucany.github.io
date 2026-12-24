@@ -2,7 +2,20 @@
 import Layout from '../../layouts/Layout.astro';
 import ArchiveCard from '../../components/ArchiveCard.astro';
 import data from '../../data/archive.json';
-const items=data.sort((a,b)=>b.date.localeCompare(a.date));
+const items=[...data].sort((a,b)=>b.date.localeCompare(a.date));
 const years=[...new Set(items.map(a=>a.date.slice(0,4)))];
+const colors=['#FFFFFF','#ECD68A','#B9C88A'];
+const colorFor=(year:string)=>colors[((Number(year)-2026)%3+3)%3];
 ---
-<Layout title="Archiv akcí | Klub maminek"><main class="wrap"><section><h1>Co jsme společně zažili</h1>{years.map(y=><section><h2>{y}</h2><div class="grid">{items.filter(a=>a.date.startsWith(y)).map(a=><ArchiveCard a={a}/>)}</div></section>)}</section></main></Layout>
+<Layout title="Archiv akcí | Klub maminek">
+  <main class="archive-page">
+    <div class="wrap archive-heading"><h1>Co jsme společně zažili</h1></div>
+    {years.map((year,i)=><section class="archive-year" style={`--year-color:${colorFor(year)};--previous-color:${i===0?'#D98077':colorFor(years[i-1])}`}>
+      <div class="wrap">
+        <h2>{year}</h2>
+        <div class="grid">{items.filter(a=>a.date.startsWith(year)).map(a=><ArchiveCard a={a}/>)}</div>
+      </div>
+    </section>)}
+    {years.length>0 && <div class="archive-end-wave" style={`--year-color:${colorFor(years[years.length-1])}`}/>}
+  </main>
+</Layout>
